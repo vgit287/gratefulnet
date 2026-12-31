@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to zdr_policy.json and set account_zdr_confirmed to true ONLY after the provider/org has confirmed zero data retention in writing or in the account settings. The probe never assumes account-level ZDR.",
+  "claude": {"account_zdr_confirmed": false, "note": ""},
+  "openai": {"account_zdr_confirmed": false, "note": ""},
+  "grok": {"account_zdr_confirmed": false, "note": ""},
+  "openrouter": {"account_zdr_confirmed": false, "note": ""}
+}

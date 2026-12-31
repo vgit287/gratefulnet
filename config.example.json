@@ -1,0 +1,27 @@
+{
+  "_comment": "Copy to config.json and edit. All other Tailscale devices are discovered automatically.",
+  "display_name": "GratefulNet",
+  "host_name": "",
+  "host_hardware": "",
+  "external_volume": "",
+  "vm_process": "",
+  "remote_ssh_target": "",
+  "devices": {
+    "example-laptop": {
+      "display_name": "Example Laptop",
+      "category": "computers",
+      "category_label": "Computers",
+      "illustration": "laptop",
+      "passive_only": true,
+      "featured": false
+    },
+    "example-phone": {
+      "display_name": "Example Phone",
+      "category": "mobile",
+      "category_label": "Mobile",
+      "illustration": "iphone",
+      "passive_only": true,
+      "featured": false
+    }
+  }
+}

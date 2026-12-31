@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template. Generate an installed plist with render_launchd.py; see README.md. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.gratefulnet.llm-probe</string>
+	<key>UserName</key>
+	<string>__USER__</string>
+	<key>GroupName</key>
+	<string>staff</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>__PYTHON__</string>
+		<string>__APP_DIR__/llm_probe.py</string>
+		<string>--output</string>
+		<string>__APP_DIR__/data/llm-health.json</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>__HOME__</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>__APP_DIR__</string>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StartInterval</key>
+	<integer>43200</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>LowPriorityIO</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>__HOME__/Library/Logs/gratefulnet-llm-probe.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>__HOME__/Library/Logs/gratefulnet-llm-probe.err.log</string>
+</dict>
+</plist>

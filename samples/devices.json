@@ -1,0 +1,891 @@
+{
+  "snapshot": {
+    "mode": "preview",
+    "tailnet_name": "GratefulNet",
+    "subtitle": "Homelab",
+    "generated_at": "2026-12-31T06:48:00.888287Z",
+    "summary": {
+      "online": 5,
+      "total": 5,
+      "direct": 4,
+      "relay": 1
+    },
+    "devices": [
+      {
+        "id": "example-server",
+        "name": "Example Server",
+        "hostname": "example-server",
+        "magic_dns": "example-server.example-tailnet.example",
+        "ip": "192.0.2.11",
+        "category": "computers",
+        "category_label": "Computers",
+        "illustration": "mac-mini",
+        "subtitle": "macOS · Dashboard Server",
+        "status": "direct",
+        "status_label": "Direct",
+        "online": true,
+        "latency_ms": 0.8,
+        "derp": "example-relay",
+        "featured": true,
+        "metrics": {
+          "cpu_pct": 18,
+          "ram_pct": 54,
+          "cpu_history": [
+            10.9,
+            12.7,
+            18.5,
+            16.2,
+            19.6,
+            23.1,
+            20.6,
+            24.7,
+            25.3,
+            25.2,
+            15.0,
+            14.3,
+            9.4,
+            15.3,
+            13.5,
+            7.2,
+            19.2,
+            21.7,
+            21.3,
+            23.5,
+            20.3,
+            19.4,
+            24.2,
+            17.2
+          ],
+          "ram_history": [
+            55.7,
+            58.0,
+            57.5,
+            57.9,
+            56.9,
+            59.7,
+            53.8,
+            51.2,
+            50.3,
+            49.1,
+            49.1,
+            49.0,
+            49.0,
+            51.8,
+            53.5,
+            56.7,
+            55.5,
+            55.1,
+            55.7,
+            56.8,
+            54.3,
+            54.8,
+            53.7,
+            50.1
+          ]
+        },
+        "bars": [
+          {
+            "label": "Internal SSD",
+            "value": "200 GB free",
+            "pct": 60,
+            "tone": "mint"
+          },
+          {
+            "label": "/Volumes/ExampleDrive",
+            "value": "1 TB free",
+            "pct": 50,
+            "tone": "mint"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Inference",
+            "value": "Magnitude · Ollama"
+          },
+          {
+            "label": "Uptime",
+            "value": "10d 2h"
+          }
+        ],
+        "details": {
+          "os": "macOS",
+          "hardware": "Generic macOS Host",
+          "route": "Direct",
+          "tailscale_version": "example",
+          "key_expiry": "Example",
+          "services": [
+            {
+              "name": "Magnitude Inference",
+              "port": ":10100",
+              "state": "running"
+            },
+            {
+              "name": "Ollama API",
+              "port": ":11434",
+              "state": "running"
+            },
+            {
+              "name": "GratefulNet Collector",
+              "port": ":8787",
+              "state": "running"
+            }
+          ]
+        }
+      },
+      {
+        "id": "example-vm",
+        "name": "Example VM",
+        "hostname": "example-vm",
+        "magic_dns": "example-vm.example-tailnet.example",
+        "ip": "192.0.2.12",
+        "category": "vms",
+        "category_label": "Virtual Machines",
+        "illustration": "macos-vm",
+        "subtitle": "Linux VM · 4 CPU / 8 GB",
+        "status": "direct",
+        "status_label": "Direct",
+        "online": true,
+        "latency_ms": 1.4,
+        "derp": "example-relay",
+        "featured": true,
+        "metrics": {
+          "cpu_pct": 12,
+          "ram_pct": 61,
+          "cpu_history": [
+            11.3,
+            10.7,
+            10.5,
+            5.1,
+            11.1,
+            12.0,
+            14.9,
+            13.2,
+            14.4,
+            16.2,
+            13.2,
+            13.2,
+            7.5,
+            6.0,
+            9.5,
+            6.4,
+            7.5,
+            10.5,
+            9.3,
+            9.1,
+            17.0,
+            17.0,
+            18.2,
+            17.6
+          ],
+          "ram_history": [
+            59.4,
+            57.8,
+            59.8,
+            57.6,
+            59.5,
+            59.8,
+            61.4,
+            65.0,
+            61.8,
+            63.5,
+            62.2,
+            61.9,
+            63.7,
+            59.4,
+            59.6,
+            58.1,
+            59.3,
+            58.4,
+            58.0,
+            60.3,
+            61.4,
+            64.2,
+            63.8,
+            62.4
+          ]
+        },
+        "bars": [
+          {
+            "label": "VM Disk",
+            "value": "100 GB free",
+            "pct": 20,
+            "tone": "mint"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Search",
+            "value": "Demo service"
+          },
+          {
+            "label": "Backups",
+            "value": "Demo service"
+          }
+        ],
+        "details": {
+          "os": "Linux",
+          "hardware": "4 vCPU · 8 GB RAM",
+          "route": "Direct",
+          "tailscale_version": "example",
+          "key_expiry": "Example",
+          "services": [
+            {
+              "name": "Demo Web Service",
+              "port": ":8080",
+              "state": "running"
+            },
+            {
+              "name": "SSH Daemon",
+              "port": ":22",
+              "state": "running"
+            }
+          ]
+        }
+      },
+      {
+        "id": "example-desktop",
+        "name": "Example Desktop",
+        "hostname": "example-desktop",
+        "magic_dns": "example-desktop.example-tailnet.example",
+        "ip": "192.0.2.13",
+        "category": "computers",
+        "category_label": "Computers",
+        "illustration": "mac-desktop",
+        "subtitle": "macOS Desktop · Workstation",
+        "status": "direct",
+        "status_label": "Direct",
+        "online": true,
+        "latency_ms": 2.3,
+        "derp": "example-relay",
+        "featured": true,
+        "metrics": {
+          "cpu_pct": 15,
+          "ram_pct": 48,
+          "cpu_history": [
+            7.7,
+            11.4,
+            16.8,
+            21.7,
+            17.4,
+            17.0,
+            16.9,
+            19.9,
+            11.3,
+            14.5,
+            11.7,
+            5.4,
+            9.5,
+            9.9,
+            11.8,
+            20.2,
+            13.9,
+            15.2,
+            25.3,
+            19.9,
+            16.5,
+            15.6,
+            13.3,
+            16.6
+          ],
+          "ram_history": [
+            46.9,
+            45.0,
+            49.3,
+            51.8,
+            52.7,
+            51.4,
+            51.7,
+            49.4,
+            48.9,
+            45.2,
+            47.0,
+            45.6,
+            43.5,
+            44.4,
+            47.2,
+            46.9,
+            51.2,
+            52.6,
+            52.8,
+            49.1,
+            48.7,
+            48.9,
+            48.0,
+            48.4
+          ]
+        },
+        "bars": [
+          {
+            "label": "System Volume",
+            "value": "300 GB free",
+            "pct": 40,
+            "tone": "mint"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Latency",
+            "value": "2.3 ms · Direct"
+          },
+          {
+            "label": "Uptime",
+            "value": "6d 4h"
+          }
+        ],
+        "details": {
+          "os": "macOS",
+          "hardware": "Generic Desktop Computer",
+          "route": "Direct",
+          "tailscale_version": "example",
+          "key_expiry": "Example",
+          "services": [
+            {
+              "name": "Tailscale",
+              "port": "mesh",
+              "state": "running"
+            }
+          ]
+        }
+      },
+      {
+        "id": "example-phone",
+        "name": "Example Phone",
+        "hostname": "example-phone",
+        "magic_dns": "example-phone.example-tailnet.example",
+        "ip": "192.0.2.14",
+        "category": "mobile",
+        "category_label": "Mobile",
+        "illustration": "iphone",
+        "subtitle": "Mobile · Tailscale Client",
+        "status": "relay",
+        "status_label": "Relay",
+        "online": true,
+        "latency_ms": 28.4,
+        "derp": "example-relay",
+        "featured": false,
+        "metrics": {
+          "cpu_pct": null,
+          "ram_pct": null,
+          "battery_pct": 84
+        },
+        "bars": [
+          {
+            "label": "Battery",
+            "value": "80%",
+            "pct": 80,
+            "tone": "mint"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Route",
+            "value": "Relayed · 28.4 ms"
+          },
+          {
+            "label": "Last seen",
+            "value": "Just now"
+          }
+        ],
+        "details": {
+          "os": "iOS",
+          "hardware": "Generic Smartphone",
+          "route": "Relayed",
+          "tailscale_version": "example",
+          "key_expiry": "Example",
+          "services": [
+            {
+              "name": "Tailscale",
+              "port": "mobile",
+              "state": "running"
+            }
+          ]
+        },
+        "passive_only": true
+      },
+      {
+        "id": "example-cloud",
+        "name": "Example Cloud",
+        "hostname": "example-cloud",
+        "magic_dns": "example-cloud.example-tailnet.example",
+        "ip": "192.0.2.15",
+        "category": "infrastructure",
+        "category_label": "Infrastructure",
+        "illustration": "cloud-box",
+        "subtitle": "Linux Cloud Server",
+        "status": "direct",
+        "status_label": "Direct",
+        "online": true,
+        "latency_ms": 4.1,
+        "derp": "example-relay",
+        "featured": false,
+        "metrics": {
+          "cpu_pct": 9,
+          "ram_pct": 32
+        },
+        "bars": [
+          {
+            "label": "System Volume",
+            "value": "80 GB free",
+            "pct": 20,
+            "tone": "mint"
+          }
+        ],
+        "rows": [
+          {
+            "label": "Route",
+            "value": "Direct"
+          },
+          {
+            "label": "Last seen",
+            "value": "Just now"
+          }
+        ],
+        "details": {
+          "os": "Linux",
+          "hardware": "Generic Linux Server",
+          "route": "Direct",
+          "tailscale_version": "example",
+          "key_expiry": "Example",
+          "services": [
+            {
+              "name": "Tailscale",
+              "port": "mesh",
+              "state": "running"
+            }
+          ]
+        }
+      }
+    ],
+    "local_models": {
+      "host": "Example Server",
+      "simulated": true,
+      "models": [
+        {
+          "id": "mistral-5-nano-95b",
+          "name": "Mistral 5 Nano 95B",
+          "engine": "Magnitude",
+          "quant": "IQ2_XXS",
+          "size": "33.1 GB",
+          "status": "ready",
+          "target_tok_s": 38.4,
+          "load_s": 2.42
+        },
+        {
+          "id": "gemma-4-e2b",
+          "name": "Gemma 4 E2B",
+          "engine": "Magnitude",
+          "quant": "Q4_0",
+          "size": "1.9 GB",
+          "status": "ready",
+          "target_tok_s": 114.6,
+          "load_s": 0.68
+        },
+        {
+          "id": "qwen3-14b",
+          "name": "Qwen3 14B",
+          "engine": "Ollama",
+          "quant": "Q4_K_M",
+          "size": "9.0 GB",
+          "status": "ready",
+          "target_tok_s": 54.2,
+          "load_s": 1.35
+        }
+      ]
+    },
+    "agents": [
+      {
+        "id": "magnitude-inference",
+        "name": "Magnitude Inference",
+        "host": "Example Server",
+        "endpoint": "127.0.0.1:10100",
+        "status": "running",
+        "status_label": "Running",
+        "detail": "Example local models ready",
+        "uptime": "10d 2h"
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "host": "Example Server",
+        "endpoint": "127.0.0.1:11434",
+        "status": "running",
+        "status_label": "Running",
+        "detail": "Example Ollama model available",
+        "uptime": "10d 2h"
+      },
+      {
+        "id": "backup",
+        "name": "Nightly Backup",
+        "host": "Example VM",
+        "endpoint": "backup",
+        "status": "scheduled",
+        "status_label": "Scheduled",
+        "detail": "Example backup scheduled for tonight",
+        "uptime": "10d 2h"
+      },
+      {
+        "id": "demo-web",
+        "name": "Demo Web Service",
+        "host": "Example VM",
+        "endpoint": ":8080",
+        "status": "running",
+        "status_label": "Running",
+        "detail": "Example service is healthy",
+        "uptime": "10d 2h"
+      }
+    ]
+  },
+  "traffic": {
+    "generated_at": "2026-12-31T06:48:00.888287Z",
+    "hub": {
+      "label": "GratefulNet",
+      "online": 5,
+      "total": 5
+    },
+    "nodes": [
+      {
+        "id": "example-server",
+        "label": "Example Server",
+        "icon": "mini",
+        "pos": "top-left",
+        "active": true
+      },
+      {
+        "id": "example-vm",
+        "label": "Example VM",
+        "icon": "vm",
+        "pos": "bottom-left",
+        "active": true
+      },
+      {
+        "id": "example-desktop",
+        "label": "Example Desktop",
+        "icon": "desktop",
+        "pos": "top-right",
+        "active": true
+      },
+      {
+        "id": "example-cloud",
+        "label": "Example Cloud",
+        "icon": "cloud",
+        "pos": "bottom-right",
+        "active": true
+      }
+    ],
+    "streams": [
+      {
+        "id": "example-server",
+        "name": "Example Server",
+        "route": "Direct",
+        "rate_label": "2.84 MB/s",
+        "sent_total": "1.12 GB",
+        "recv_total": "846 MB",
+        "sent": [
+          55.6,
+          65.3,
+          58.4,
+          72.0,
+          53.9,
+          55.5,
+          57.8,
+          39.9,
+          49.7,
+          43.2,
+          40.7,
+          47.0,
+          51.9,
+          53.0,
+          73.4,
+          63.1,
+          77.6,
+          72.6,
+          48.9,
+          48.3,
+          47.1,
+          49.5,
+          31.1,
+          40.5,
+          36.6,
+          50.8,
+          60.1,
+          62.6,
+          54.8,
+          71.5,
+          64.8,
+          72.1,
+          59.1,
+          63.3,
+          58.8,
+          49.6
+        ],
+        "recv": [
+          46.4,
+          56.5,
+          50.9,
+          25.6,
+          39.7,
+          35.4,
+          35.9,
+          25.1,
+          48.1,
+          44.2,
+          58.8,
+          56.6,
+          62.8,
+          60.8,
+          48.8,
+          50.6,
+          51.2,
+          44.2,
+          40.9,
+          22.2,
+          35.2,
+          43.3,
+          37.0,
+          37.2,
+          57.7,
+          57.3,
+          67.3,
+          50.5,
+          43.2,
+          48.4,
+          48.3,
+          38.8,
+          23.5,
+          27.3,
+          24.2,
+          34.0
+        ]
+      },
+      {
+        "id": "example-vm",
+        "name": "Example VM",
+        "route": "Direct",
+        "rate_label": "640 KB/s",
+        "sent_total": "418 MB",
+        "recv_total": "294 MB",
+        "sent": [
+          19.2,
+          31.2,
+          36.0,
+          27.9,
+          43.1,
+          38.2,
+          47.1,
+          56.7,
+          44.2,
+          40.2,
+          39.9,
+          32.4,
+          35.1,
+          23.8,
+          19.5,
+          22.1,
+          24.8,
+          37.3,
+          24.8,
+          42.8,
+          52.9,
+          53.1,
+          43.4,
+          42.4,
+          43.6,
+          31.7,
+          45.4,
+          36.3,
+          33.6,
+          28.9,
+          36.4,
+          27.7,
+          25.5,
+          37.2,
+          43.7,
+          54.7
+        ],
+        "recv": [
+          21.7,
+          22.8,
+          23.2,
+          22.8,
+          27.8,
+          30.3,
+          35.2,
+          33.9,
+          34.9,
+          37.9,
+          45.1,
+          29.8,
+          31.0,
+          27.7,
+          26.0,
+          21.7,
+          27.9,
+          30.6,
+          27.7,
+          25.9,
+          41.2,
+          44.6,
+          40.7,
+          46.7,
+          46.7,
+          44.7,
+          28.8,
+          24.2,
+          30.0,
+          19.0,
+          18.5,
+          16.3,
+          31.0,
+          26.6,
+          29.9,
+          40.8
+        ]
+      },
+      {
+        "id": "example-phone",
+        "name": "Example Phone",
+        "route": "Relay",
+        "rate_label": "184 KB/s",
+        "sent_total": "96 MB",
+        "recv_total": "142 MB",
+        "sent": [
+          32.5,
+          37.8,
+          25.1,
+          26.3,
+          17.7,
+          22.5,
+          12.8,
+          12.7,
+          20.0,
+          10.6,
+          15.1,
+          21.0,
+          32.2,
+          30.5,
+          34.4,
+          38.4,
+          27.0,
+          27.1,
+          19.3,
+          24.3,
+          10.2,
+          19.1,
+          13.2,
+          18.2,
+          15.7,
+          30.2,
+          25.2,
+          30.3,
+          38.9,
+          34.0,
+          28.3,
+          23.9,
+          29.8,
+          23.2,
+          18.9,
+          16.2
+        ],
+        "recv": [
+          30.7,
+          40.6,
+          46.3,
+          30.0,
+          37.7,
+          21.9,
+          22.1,
+          26.9,
+          15.9,
+          22.7,
+          15.4,
+          31.9,
+          30.0,
+          26.6,
+          31.9,
+          38.3,
+          42.8,
+          36.6,
+          39.5,
+          20.8,
+          21.9,
+          13.6,
+          24.6,
+          23.7,
+          30.3,
+          18.3,
+          36.9,
+          29.0,
+          33.2,
+          32.3,
+          35.6,
+          40.2,
+          29.2,
+          28.3,
+          26.8,
+          25.8
+        ]
+      }
+    ]
+  },
+  "activity": {
+    "generated_at": "2026-12-31T06:48:00.888287Z",
+    "events": [
+      {
+        "minutes_ago": 1,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Backups",
+        "host": "Example VM",
+        "message": "Example backup completed successfully"
+      },
+      {
+        "minutes_ago": 4,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Tailscale Mesh",
+        "host": "Example Cloud",
+        "message": "Example cloud device is online"
+      },
+      {
+        "minutes_ago": 9,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Demo Web Service",
+        "host": "Example VM",
+        "message": "Example health check returned 200 OK"
+      },
+      {
+        "minutes_ago": 16,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Magnitude",
+        "host": "Example Server",
+        "message": "Example local models are ready"
+      },
+      {
+        "minutes_ago": 24,
+        "time": "06:47:00",
+        "severity": "warn",
+        "source": "Storage Watch",
+        "host": "Example Server",
+        "message": "Example warning: external drive is approaching capacity"
+      },
+      {
+        "minutes_ago": 38,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Tailscale Mesh",
+        "host": "Example Phone",
+        "message": "Example phone switched to a relayed connection"
+      },
+      {
+        "minutes_ago": 78,
+        "time": "06:47:00",
+        "severity": "ok",
+        "source": "Ollama",
+        "host": "Example Server",
+        "message": "Example Ollama model check completed"
+      }
+    ]
+  }
+}
